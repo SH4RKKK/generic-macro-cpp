@@ -1,0 +1,8 @@
+# generic-macro-cpp
+
+A console tool that runs in the background and sends keystroke combinations via the Windows API
+when numpad buttons or mouse buttons are pressed, but only while a specific window is in focus.
+The console window is hidden on startup.
+
+**Written:** December 2020  
+**Language:** C++ (MSVC)
