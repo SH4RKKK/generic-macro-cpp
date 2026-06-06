@@ -6,3 +6,9 @@ The console window is hidden on startup.
 
 **Written:** December 2020  
 **Language:** C++ (MSVC)
+
+## Notes
+
+Written as a replacement for [Gunslinger.ahk](https://github.com/SH4RKKK/macros-ahk/blob/main/Gunslinger.ahk),
+which had unacceptable input lag. The direct Win32 API calls give significantly lower
+and more consistent response times than the AHK equivalent.
