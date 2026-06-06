@@ -20,7 +20,7 @@ void Stealth()
 
 int main()
 {
-    std::string TargetProcess = "Shattered Empire";
+    std::string TargetProcess = ""; //Game window title here
     Stealth();
     while (true)
     {
